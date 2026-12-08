@@ -1,0 +1,72 @@
+
+/* GENERAL PAGE STYLING */
+
+body {
+    background-color: #111111;
+    color: #e5dccb;
+    font-family: Georgia, serif;
+    margin: 0;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 60px 20px 30px;
+    border-bottom: 1px solid #55432e;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 4px;
+    color: #c9a66b;
+}
+
+header p {
+    color: #aaa08e;
+    font-style: italic;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 30px;
+}
+
+nav a {
+    color: #d5c5a3;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #c9a66b;
+}
+
+/* CONTENT */
+
+main {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+section {
+    padding: 35px 0;
+    border-bottom: 1px solid #443728;
+}
+
+section h2 {
+    color: #c9a66b;
+    font-size: 27px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #887c69;
+    font-size: 13px;
+}
