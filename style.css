@@ -71,3 +71,29 @@ footer {
     color: #B88A45;
     font-size: 13px;
 }
+
+/* WOLF BACKGROUND WATERMARK */
+
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 60px;
+    right: 0;
+
+    width: 55%;
+    height: 800px;
+
+    background-image: url("wolf-emblem.png");
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: contain;
+
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: -1;
+}
