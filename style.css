@@ -97,3 +97,54 @@ body::before {
     pointer-events: none;
     z-index: -1;
 }
+
+/* REFINED TYPOGRAPHY AND LAYOUT */
+
+header h1 {
+    font-size: clamp(48px, 6vw, 85px);
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+nav a {
+    font-size: 19px;
+}
+
+main {
+    max-width: 1200px;
+    padding: 0 8%;
+}
+
+#home {
+    min-height: 300px;
+    padding-top: 30px;
+}
+
+#home h2 {
+    font-size: 65px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+#home p {
+    max-width: 550px;
+    font-size: 23px;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    #home h2 {
+        font-size: 42px;
+    }
+
+    body::before {
+        opacity: 0.18;
+        width: 85%;
+    }
+}
